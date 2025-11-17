@@ -45,6 +45,7 @@ class MpdClient {
 		}
 
 		const config = {
+			...(profile.password ? { password: profile.password } : {}),
 			host: profile.host,
 			port: profile.port,
 			reconnectDelay: 3000,
